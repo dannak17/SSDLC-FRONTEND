@@ -1,11 +1,7 @@
 <template>
   <div class="incidence-list">
     <h2>Mis Incidencias</h2>
-    <button @click="logout">Cerrar Sesión</button><br></br><br></br>
-
-    <router-link to="/generate_incidence">
-      <button>Generar Nueva Incidencia</button>
-    </router-link>
+    <button @click="logout">Cerrar Sesión</button>
 
     <div v-if="incidences.length">
       <div v-for="i in incidences" :key="i.id" class="incidence-item">

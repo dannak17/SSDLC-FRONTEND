@@ -1,7 +1,6 @@
 <template>
   <div class="incidence-form">
     <h1>Generar Incidencia</h1>
-    <button @click="goToIncidences">Ver Incidencias Guardadas</button>
 
     <div class="selectors">
       <label>Lugar:</label>

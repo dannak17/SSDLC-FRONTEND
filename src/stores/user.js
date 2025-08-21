@@ -8,7 +8,7 @@ export const useUserStore = defineStore('user', {
   }),
   actions: {
     async login(credentials) {
-      await axios.get('/sanctum/csrf-cookie')
+      //await axios.get('/sanctum/csrf-cookie')
       const response = await axios.post('/api/login', credentials)
       this.token = response.data.access_token
       axios.defaults.headers.common['Authorization'] = `Bearer ${this.token}`
